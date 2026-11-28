@@ -181,14 +181,14 @@ export default function RotatingCube() {
         ref={topContentRef}
         rotation={[Math.PI / 2, 0, 0]}
         position={[0, -0.51, 0]}
-        nae="Featured Project - Oxypolis"
-        description={["My Team's entry at Global Game Jam 2025 (Theme : Bubble), Oxypolis - a farm game where you build a space station and grow it",
+        nae="Featured Project - NONO99"
+        description={["Part of 42's Transcendence project, a recreation of the card game ONO99. Playable online with 3D graphics, Guilds, Elo and much more",
         <br/>,<br/>,
         "Check the project ",
-        <a href="https://github.com/0yech/Oxypolis">
+        <a href="https://ono99.0ye.ch/">
         here
         </a>]}
-        imageUrl="Oxypolis.png"
+        imageUrl="NONO99.png"
       >
       </BotContainer>
       <Button
@@ -203,13 +203,13 @@ export default function RotatingCube() {
         ref={leftContentRef}
         rotation={[0, -Math.PI / 2, 0]}
         position={[-0.51, 0, 0]}
-        nae="Specializing in C @ 42"
-        description={["Currently recreating Raytracing C (42 miniRT)",
+        nae="Current activity"
+        description={["Currently building a GameBoy emulator in Rust (retroemu)",
         <br/>,<br/>,
         "Technologies and languages i've worked with so far :",
-        <br/>,<br/>,
-        "C, CPP, C#, PHP, Bash, Python & Django, Ruby, JS"]}
-        imageUrl="C_Logo.png"
+	<br/>,<br/>,
+	"C, C++, C#, TS/JS, PHP, Python, Rust, x86ASM, Docker and much more to fit in there"]}
+        imageUrl="Rust_Logo.png"
       >
       </Container>
       <Container
@@ -217,7 +217,7 @@ export default function RotatingCube() {
         rotation={[0, Math.PI / 2, 0]}
         position={[0.51, 0, 0]}
         nae="Cheyo"
-        description={["42 Student in Lausanne, learning C and Low Level enthusiast.",
+        description={["42 Tutor & Transcender, with interest in low level development",
         <br/>,<br/>,
         "This Portfolio is a recreation of the Gamecube Bios"]}
         imageUrl="cheyo.jpeg"
